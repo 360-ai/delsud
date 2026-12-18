@@ -12,15 +12,15 @@ let cms: any = {
   hero_eyebrow: 'Bar · Ristorante · Pizzeria · Frankenberg (Eder)',
   hero_title: 'DEL SUD',
   hero_subtitle: 'Cucina autentica del sud Italia',
-  hero_motto: 'Sentirsi bene e godere — Wohlfühlen und genießen',
+  hero_motto: 'Sentirsi bene e godere · Wohlfühlen und genießen',
   instagram_url: 'https://www.instagram.com/del_sud_italiano_/',
-  about_text_1: 'Süditalien endet nicht am Mittelmeer. Im Del Sud bringen wir unsere Heimat nach Frankenberg — mit überlieferten Familienrezepten, handwerklicher Kochkunst und Zutaten, bei denen wir keine Kompromisse kennen. Denn unsere Leidenschaft gilt vor allem einem: Gästen, die sich bei uns wirklich wohlfühlen.',
-  about_text_2: 'Ob Mittagstisch, romantisches Abendessen oder entspannter Abend an unserer Bar — bei uns findet jeder Anlass den richtigen Rahmen.',
+  about_text_1: 'Süditalien endet nicht am Mittelmeer. Im Del Sud bringen wir unsere Heimat nach Frankenberg, mit überlieferten Familienrezepten, handwerklicher Kochkunst und Zutaten, bei denen wir keine Kompromisse kennen. Denn unsere Leidenschaft gilt vor allem einem: Gästen, die sich bei uns wirklich wohlfühlen.',
+  about_text_2: 'Ob Mittagstisch, romantisches Abendessen oder entspannter Abend an unserer Bar: Bei uns findet jeder Anlass den richtigen Rahmen.',
 };
 
 const fallbackGalerie = [
   { bild: { filename: '/images/galerie-01.webp' }, beschriftung: 'Del Sud in der Ritterstraße' },
-  { bild: { filename: '/images/galerie-02.webp' }, beschriftung: 'Herzlich willkommen – unser Eingang' },
+  { bild: { filename: '/images/galerie-02.webp' }, beschriftung: 'Herzlich willkommen: unser Eingang' },
   { bild: { filename: '/images/galerie-03.webp' }, beschriftung: 'Gemütliches Ambiente mit Vinothek' },
   { bild: { filename: '/images/galerie-04.webp' }, beschriftung: 'Unser Pizzaiolo bei der Arbeit' },
   { bild: { filename: '/images/galerie-05.webp' }, beschriftung: 'Einladender Gastraum' },
@@ -40,14 +40,14 @@ const fallbackGalerie = [
   { bild: { filename: '/images/galerie-19.webp' }, beschriftung: 'Insalata di Mare' },
   { bild: { filename: '/images/galerie-20.webp' }, beschriftung: 'Pizza & italienisches Flair' },
   { bild: { filename: '/images/galerie-21.webp' }, beschriftung: 'Fusilli mit Pesto & Rucola' },
-  { bild: { filename: '/images/galerie-22.webp' }, beschriftung: 'Italienisches Bier – Ichnusa & Peroni' },
+  { bild: { filename: '/images/galerie-22.webp' }, beschriftung: 'Italienisches Bier: Ichnusa & Peroni' },
   { bild: { filename: '/images/galerie-23.webp' }, beschriftung: 'Pasta mit Gamberi' },
   { bild: { filename: '/images/galerie-24.webp' }, beschriftung: 'Dolce-Kreation des Hauses' },
   { bild: { filename: '/images/galerie-25.webp' }, beschriftung: 'Pasta mit hausgemachtem Pesto' },
   { bild: { filename: '/images/galerie-26.webp' }, beschriftung: 'Beste Zutaten aus Italien' },
   { bild: { filename: '/images/galerie-27.webp' }, beschriftung: 'Tagliatelle al Pesto' },
   { bild: { filename: '/images/galerie-28.webp' }, beschriftung: 'Cannelloni al Forno' },
-  { bild: { filename: '/images/galerie-29.webp' }, beschriftung: 'Frische Pasta – jeden Tag' },
+  { bild: { filename: '/images/galerie-29.webp' }, beschriftung: 'Frische Pasta, jeden Tag' },
   { bild: { filename: '/images/galerie-30.webp' }, beschriftung: 'Herzhafte Bruschetta' },
 ];
 
@@ -68,10 +68,10 @@ const galerie = (Array.isArray(cms.galerie) && cms.galerie.length > 0) ? cms.gal
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Del Sud – Italienisches Restaurant & Pizzeria in Frankenberg (Eder)</title>
+  <title>Del Sud | Italienisches Restaurant & Pizzeria in Frankenberg (Eder)</title>
 
   <!-- SEO Meta-Tags -->
-  <meta name="description" content="Del Sud – Authentische italienische Küche in Frankenberg (Eder). Handgemachte Pizza, frische Pasta, erlesene Weine. Do–Di geöffnet. Jetzt reservieren!" />
+  <meta name="description" content="Del Sud: Authentische italienische Küche in Frankenberg (Eder). Handgemachte Pizza, frische Pasta, erlesene Weine. Donnerstag bis Dienstag geöffnet. Jetzt reservieren!" />
   <meta name="keywords" content="Pizzeria Frankenberg, italienisches Restaurant, Pizza Frankenberg Eder, Del Sud, Ristorante, Bar, Reservierung, italienisch essen Frankenberg" />
   <meta name="author" content="Bar Ristorante Pizzeria del Sud GmbH" />
   <meta name="robots" content="index, follow" />
@@ -80,7 +80,7 @@ const galerie = (Array.isArray(cms.galerie) && cms.galerie.length > 0) ? cms.gal
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 
   <!-- Open Graph / Social Media -->
-  <meta property="og:title" content="Del Sud – Italienisches Restaurant & Pizzeria Frankenberg" />
+  <meta property="og:title" content="Del Sud | Italienisches Restaurant & Pizzeria Frankenberg" />
   <meta property="og:description" content="Authentische italienische Küche in Frankenberg. Handgemachte Pizza, Pasta & mehr. Jetzt reservieren!" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://delsud-frankenberg.de/" />
@@ -89,11 +89,11 @@ const galerie = (Array.isArray(cms.galerie) && cms.galerie.length > 0) ? cms.gal
   <meta property="og:image" content="https://delsud-frankenberg.de/images/og-image.jpg?v=2" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Del Sud – Restaurant in Frankenberg (Eder)" />
+  <meta property="og:image:alt" content="Del Sud | Restaurant in Frankenberg (Eder)" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Del Sud – Pizzeria & Ristorante Frankenberg" />
+  <meta name="twitter:title" content="Del Sud | Pizzeria & Ristorante Frankenberg" />
   <meta name="twitter:description" content="Authentische italienische Küche in Frankenberg (Eder). Reservieren Sie jetzt!" />
   <meta name="twitter:image" content="https://delsud-frankenberg.de/images/og-image.jpg?v=2" />
 
@@ -108,6 +108,7 @@ const galerie = (Array.isArray(cms.galerie) && cms.galerie.length > 0) ? cms.gal
   <meta http-equiv="X-Frame-Options" content="SAMEORIGIN" />
   <style>
     @font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:600;font-display:swap;src:url('/fonts/cormorant-garamond-600.woff2') format('woff2');}
+    @font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:600;font-display:swap;src:url('/fonts/cormorant-garamond-600-italic.woff2') format('woff2');}
     @font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:700;font-display:swap;src:url('/fonts/cormorant-garamond-700.woff2') format('woff2');}
     @font-face{font-family:'Mulish';font-style:normal;font-weight:400;font-display:swap;src:url('/fonts/mulish-400.woff2') format('woff2');}
     @font-face{font-family:'Mulish';font-style:normal;font-weight:700;font-display:swap;src:url('/fonts/mulish-700.woff2') format('woff2');}
@@ -176,7 +177,7 @@ const galerie = (Array.isArray(cms.galerie) && cms.galerie.length > 0) ? cms.gal
     .nav-links a:hover{color:var(--gold-lt);}
     .nav-cta{background:var(--gold);color:#fff;padding:9px 22px;border-radius:50px;font-size:0.76rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;transition:var(--ease);}
     .nav-cta:hover{background:#fff;color:var(--burg);}
-    .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;}
+    .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:12px 10px;margin-right:-10px;background:none;border:none;}
     .hamburger span{display:block;width:24px;height:2px;background:var(--gold);border-radius:2px;transition:var(--ease);}
     .hamburger.open span:nth-child(1){transform:rotate(45deg) translate(5px,5px);}
     .hamburger.open span:nth-child(2){opacity:0;}
@@ -285,7 +286,7 @@ const galerie = (Array.isArray(cms.galerie) && cms.galerie.length > 0) ? cms.gal
     .speisekarte-bar-text{display:flex;align-items:center;gap:16px;}
     .speisekarte-bar-text svg{width:28px;height:28px;stroke:var(--gold-lt);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0;}
     .speisekarte-bar-text span{font-family:var(--font-serif);font-size:1.25rem;color:#fff;}
-    .speisekarte-bar-text small{display:block;font-size:0.82rem;color:rgba(255,255,255,0.45);font-family:var(--font-sans);margin-top:3px;font-style:italic;}
+    .speisekarte-bar-text small{display:block;font-size:0.82rem;color:rgba(255,255,255,0.45);font-family:var(--font-sans);margin-top:3px;}
     .btn-speisekarte{display:inline-flex;align-items:center;gap:10px;padding:13px 28px;border:1.5px solid var(--gold);background:var(--gold);color:var(--burg);font-size:0.88rem;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none;border-radius:6px;transition:var(--ease);white-space:nowrap;font-weight:700;}
     .btn-speisekarte:hover{background:transparent;color:var(--gold-lt);}
     .btn-speisekarte svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;}
@@ -321,7 +322,7 @@ const galerie = (Array.isArray(cms.galerie) && cms.galerie.length > 0) ? cms.gal
     .review-card:hover{transform:translateY(-4px);box-shadow:0 12px 36px rgba(61,16,16,0.1);}
     .review-stars{display:flex;gap:2px;margin-bottom:14px;}
     .review-stars svg{width:16px;height:16px;fill:var(--gold);}
-    .review-text{font-size:0.92rem;color:var(--text);line-height:1.75;margin-bottom:18px;font-style:italic;}
+    .review-text{font-size:0.92rem;color:var(--text);line-height:1.75;margin-bottom:18px;}
     .review-author{font-size:0.8rem;font-weight:700;letter-spacing:0.06em;color:var(--muted);text-transform:uppercase;}
     .reviews-meta{text-align:center;margin-top:40px;}
     .reviews-badge{display:inline-flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--gold-border);border-radius:50px;padding:14px 28px;box-shadow:0 4px 16px rgba(0,0,0,0.06);}
@@ -337,7 +338,7 @@ const galerie = (Array.isArray(cms.galerie) && cms.galerie.length > 0) ? cms.gal
     .hours{padding:110px 0;background:var(--cream-alt);}
     .hours-inner{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:start;}
     .hours-status{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--gold-border);border-radius:50px;padding:10px 20px;margin-bottom:32px;box-shadow:0 4px 16px rgba(0,0,0,0.06);}
-    .dot{width:8px;height:8px;border-radius:50%;background:#22c55e;animation:pulse2 2s infinite;}
+    .dot{width:8px;height:8px;border-radius:50%;background:#22c55e;animation:pulse2 2s infinite;flex-shrink:0;}
     .dot.closed{background:#ef4444;animation:none;}
     @keyframes pulse2{0%,100%{box-shadow:0 0 0 0 rgba(34,197,94,0.4);}50%{box-shadow:0 0 0 6px rgba(34,197,94,0);}}
     .status-text{font-size:0.78rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--text);}
@@ -397,7 +398,7 @@ const galerie = (Array.isArray(cms.galerie) && cms.galerie.length > 0) ? cms.gal
     .c-label{font-size:0.68rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold-lt);margin-bottom:4px;}
     .c-value{font-size:0.95rem;color:rgba(255,255,255,0.8);line-height:1.6;}
     .c-value a{color:var(--gold-lt);}
-    .map-ph{background:rgba(255,255,255,0.04);border:1px solid var(--gold-border);border-radius:12px;padding:36px 20px;text-align:center;color:rgba(255,255,255,0.35);font-size:0.82rem;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;margin-top:4px;}
+    .map-ph{background:rgba(255,255,255,0.04);border:1px solid var(--gold-border);border-radius:12px;padding:36px 20px;text-align:center;color:rgba(255,255,255,0.75);font-size:0.82rem;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;margin-top:4px;}
     .map-ph svg{width:28px;height:28px;stroke:rgba(201,150,58,0.45);fill:none;stroke-width:1.5;stroke-linecap:round;}
     .map-ph a{color:var(--gold-lt);text-decoration:underline;font-size:0.8rem;}
 
@@ -492,7 +493,7 @@ const galerie = (Array.isArray(cms.galerie) && cms.galerie.length > 0) ? cms.gal
     "@type": "WebSite",
     "name": "Del Sud Frankenberg",
     "url": "https://delsud-frankenberg.de",
-    "description": "Authentische italienische Küche in Frankenberg (Eder) – Pizza, Pasta, Weine & Bar.",
+    "description": "Authentische italienische Küche in Frankenberg (Eder): Pizza, Pasta, Weine & Bar.",
     "publisher": {
       "@type": "Restaurant",
       "name": "Del Sud",
@@ -528,7 +529,7 @@ const galerie = (Array.isArray(cms.galerie) && cms.galerie.length > 0) ? cms.gal
       {
         "@type": "Question",
         "name": "Gibt es bei Del Sud auch vegetarische Gerichte?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Ja, unsere Speisekarte bietet zahlreiche vegetarische Optionen — von Pizza Margherita über Pasta mit Gemüse bis zu frischen Salaten." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Ja, unsere Speisekarte bietet zahlreiche vegetarische Optionen, von Pizza Margherita über Pasta mit Gemüse bis zu frischen Salaten." }
       },
       {
         "@type": "Question",
@@ -538,7 +539,7 @@ const galerie = (Array.isArray(cms.galerie) && cms.galerie.length > 0) ? cms.gal
       {
         "@type": "Question",
         "name": "Kann man bei Del Sud Feiern und Events veranstalten?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Ja, ob Geburtstag, Konfirmation, Taufe, Familienfeier oder Firmenessen — auch für Vorträge, Lesungen und kleine Kulturabende bieten wir den passenden Rahmen. Unsere Räumlichkeiten lassen sich für geschlossene Gesellschaften anmieten, Menü und Ablauf stimmen wir individuell ab." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Ja, ob Geburtstag, Konfirmation, Taufe, Familienfeier oder Firmenessen: Auch für Vorträge, Lesungen und kleine Kulturabende bieten wir den passenden Rahmen. Unsere Räumlichkeiten lassen sich für geschlossene Gesellschaften anmieten, Menü und Ablauf stimmen wir individuell ab." }
       }
     ]
   })}></script>
@@ -650,7 +651,7 @@ const galerie = (Array.isArray(cms.galerie) && cms.galerie.length > 0) ? cms.gal
     <div class="about-grid">
       <div class="about-imgs reveal-l">
         <div class="about-tag">Ogni giorno fresco</div>
-        <img class="about-img-main" src="/images/about-exterior-2026.webp" alt="Del Sud Restaurant in Frankenberg — Fachwerk-Fassade mit italienischen Farben" width="1600" height="1200" loading="lazy" decoding="async" />
+        <img class="about-img-main" src="/images/about-exterior-2026.webp" alt="Del Sud Restaurant in Frankenberg, Fachwerk-Fassade mit italienischen Farben" width="1600" height="1200" loading="lazy" decoding="async" />
         <img class="about-img-float" src="/images/about-float.webp" alt="Das Team von Del Sud Frankenberg" width="540" height="360" loading="lazy" decoding="async" />
       </div>
       <div class="about-text reveal-r">
@@ -681,24 +682,24 @@ const galerie = (Array.isArray(cms.galerie) && cms.galerie.length > 0) ? cms.gal
         <span class="offer-num">01</span>
         <img class="offer-img" src="/images/offer-pizzeria.webp" alt="Handgemachte Pizza mit Burrata im Del Sud" width="400" height="225" loading="lazy" decoding="async" />
         <h3>Pizzeria</h3>
-        <p>Handgezogener Teig, 48 Stunden gereift, mit besten Zutaten belegt — neapolitanische Tradition auf dem Teller.</p>
+        <p>Handgezogener Teig, 48 Stunden gereift, mit besten Zutaten belegt: neapolitanische Tradition auf dem Teller.</p>
       </div>
       <div class="offer-card reveal">
         <span class="offer-num">02</span>
         <img class="offer-img" src="/images/offer-ristorante.webp" alt="Frische Pasta im Del Sud Ristorante" width="400" height="225" loading="lazy" decoding="async" />
         <h3>Ristorante</h3>
-        <p>Klassische und saisonale Gerichte der italienischen Küche — von Pasta bis Fleischspezialitäten, täglich frisch zubereitet.</p>
+        <p>Klassische und saisonale Gerichte der italienischen Küche, von Pasta bis Fleischspezialitäten, täglich frisch zubereitet.</p>
       </div>
       <div class="offer-card reveal">
         <span class="offer-num">03</span>
         <img class="offer-img" src="/images/offer-bar.webp" alt="Italienischer Wein an der Bar im Del Sud" width="400" height="225" loading="lazy" decoding="async" />
         <h3>Bar</h3>
-        <p>Caffè, Aperitivo, Weine und Cocktails — echte Barkultur in entspannter Atmosphäre, zu jeder Tageszeit.</p>
+        <p>Caffè, Aperitivo, Weine und Cocktails: echte Barkultur in entspannter Atmosphäre, zu jeder Tageszeit.</p>
       </div>
       <div class="offer-card reveal">
-        <img class="offer-img" src="/images/offer-livemusik.webp" alt="Live Musik im Del Sud Frankenberg" width="400" height="225" loading="lazy" decoding="async" />
-        <h3>Live Musik</h3>
-        <p>Bald erweitern wir unser Angebot um Live-Abende mit Musik — italienisches Flair für alle Sinne.</p>
+        <img class="offer-img" src="/images/offer-livemusik.webp" alt="Live-Musik im Del Sud Frankenberg" width="400" height="225" loading="lazy" decoding="async" />
+        <h3>Live-Musik</h3>
+        <p>Musik gehört zum italienischen Lebensgefühl. Ob und wann bei uns live gespielt wird, erfahren Sie auf Instagram.</p>
         <a class="offer-ig-hint" href={cms.instagram_url} target="_blank" rel="noopener noreferrer">
           <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.9.3 2.3.5.6.2 1 .5 1.5 1 .4.4.7.9.9 1.5.2.4.4 1.1.5 2.3.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.9-.5 2.3-.2.6-.5 1-1 1.5-.4.4-.9.7-1.5.9-.4.2-1.1.4-2.3.5-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.9-.3-2.3-.5-.6-.2-1-.5-1.5-1-.4-.4-.7-.9-.9-1.5-.2-.4-.4-1.1-.5-2.3-.1-1.3-.1-1.7-.1-4.9s0-3.6.1-4.9c.1-1.2.3-1.9.5-2.3.2-.6.5-1 1-1.5.4-.4.9-.7 1.5-.9.4-.2 1.1-.4 2.3-.5 1.3-.1 1.7-.1 4.9-.1z"/><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4z"/></svg>
           Veranstaltungen auf Instagram
@@ -710,7 +711,7 @@ const galerie = (Array.isArray(cms.galerie) && cms.galerie.length > 0) ? cms.gal
         <svg viewBox="0 0 24 24"><path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><line x1="8" y1="8" x2="16" y2="8"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="8" y1="16" x2="13" y2="16"/></svg>
         <div>
           <span>Unsere Speisekarte</span>
-          <small>Pizza, Pasta, Fleisch &amp; mehr — alles frisch, täglich zubereitet</small>
+          <small>Pizza, Pasta, Fleisch &amp; mehr, alles frisch, täglich zubereitet</small>
         </div>
       </div>
       <a href="/speisekarte/" class="btn-speisekarte">
@@ -733,8 +734,8 @@ const galerie = (Array.isArray(cms.galerie) && cms.galerie.length > 0) ? cms.gal
         <p class="eyebrow">Feiern &amp; Events</p>
         <h2 class="sec-title">Ihre Feier bei uns <em>im Del Sud</em></h2>
         <div class="gold-line"></div>
-        <p>Ob Geburtstag, Taufe, Kommunion oder Konfirmation, Familienfeier, Firmenessen oder Vereinsabend — bei uns finden Ihre besonderen Anlässe den passenden Rahmen. Unsere Räumlichkeiten lassen sich für geschlossene Gesellschaften und Events anmieten, mit italienischer Küche, herzlicher Gastfreundschaft und südländischem Ambiente.</p>
-        <p>Auch für Vorträge, Lesungen, Seminare oder kleine Kulturabende sind wir der richtige Ort — mit stimmungsvollem Ambiente und der passenden Bewirtung dazu. Wir stimmen Menü, Ablauf und Ausstattung individuell mit Ihnen ab, damit Ihre Veranstaltung genau so wird, wie Sie es sich wünschen. Sprechen Sie uns einfach an — wir beraten Sie gern.</p>
+        <p>Ob Geburtstag, Taufe, Kommunion oder Konfirmation, Familienfeier, Firmenessen oder Vereinsabend: Bei uns finden Ihre besonderen Anlässe den passenden Rahmen. Unsere Räumlichkeiten lassen sich für geschlossene Gesellschaften und Events anmieten, mit italienischer Küche, herzlicher Gastfreundschaft und südländischem Ambiente.</p>
+        <p>Auch für Vorträge, Lesungen, Seminare oder kleine Kulturabende sind wir der richtige Ort, mit stimmungsvollem Ambiente und der passenden Bewirtung dazu. Wir stimmen Menü, Ablauf und Ausstattung individuell mit Ihnen ab, damit Ihre Veranstaltung genau so wird, wie Sie es sich wünschen. Sprechen Sie uns einfach an, wir beraten Sie gern.</p>
         <a href={`tel:${cms.phone_link}`} class="btn-tel">
           <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.9 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.81 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
           Feier anfragen
@@ -766,7 +767,7 @@ const galerie = (Array.isArray(cms.galerie) && cms.galerie.length > 0) ? cms.gal
         <div class="hours-table">
           <div class="h-row"><span class="h-day">Montag</span><span class="h-time">17:30–22:00</span></div>
           <div class="h-row"><span class="h-day">Dienstag</span><span class="h-time">17:30–22:00</span></div>
-          <div class="h-row ruhetag"><span class="h-day" style="color:#bbb">Mittwoch</span><span class="h-time off">Ruhetag — geschlossen</span></div>
+          <div class="h-row ruhetag"><span class="h-day" style="color:#bbb">Mittwoch</span><span class="h-time off">Ruhetag</span></div>
           <div class="h-row"><span class="h-day">Donnerstag</span><span class="h-time">11:30–14:30 · 17:30–22:00</span></div>
           <div class="h-row"><span class="h-day">Freitag</span><span class="h-time">11:30–14:30 · 17:30–22:00</span></div>
           <div class="h-row"><span class="h-day">Samstag</span><span class="h-time">11:30–14:30 · 17:30–22:00</span></div>
@@ -793,7 +794,7 @@ const galerie = (Array.isArray(cms.galerie) && cms.galerie.length > 0) ? cms.gal
       })}
     </div>
     <div class="gallery-ig reveal" aria-label="Instagram">
-      <p>Mehr Impressionen, Gerichte und Stimmung aus dem Del Sud sehen Sie auf Instagram — dort posten wir regelmäßig neue Einblicke.</p>
+      <p>Mehr Impressionen, Gerichte und Stimmung aus dem Del Sud sehen Sie auf Instagram. Dort posten wir regelmäßig neue Einblicke.</p>
       <a class="btn-ig" href={cms.instagram_url} target="_blank" rel="noopener noreferrer">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.9.3 2.3.5.6.2 1 .5 1.5 1 .4.4.7.9.9 1.5.2.4.4 1.1.5 2.3.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.9-.5 2.3-.2.6-.5 1-1 1.5-.4.4-.9.7-1.5.9-.4.2-1.1.4-2.3.5-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.9-.3-2.3-.5-.6-.2-1-.5-1.5-1-.4-.4-.7-.9-.9-1.5-.2-.4-.4-1.1-.5-2.3-.1-1.3-.1-1.7-.1-4.9s0-3.6.1-4.9c.1-1.2.3-1.9.5-2.3.2-.6.5-1 1-1.5.4-.4.9-.7 1.5-.9.4-.2 1.1-.4 2.3-.5 1.3-.1 1.7-.1 4.9-.1zm0 1.8c-3.1 0-3.5 0-4.7.1-1 .1-1.6.2-2 .4-.5.2-.9.4-1.2.8-.4.3-.6.7-.8 1.2-.2.4-.4 1-.4 2-.1 1.2-.1 1.6-.1 4.7s0 3.5.1 4.7c.1 1 .2 1.6.4 2 .2.5.4.9.8 1.2.3.4.7.6 1.2.8.4.2 1 .4 2 .4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1-.1 1.6-.2 2-.4.5-.2.9-.4 1.2-.8.4-.3.6-.7.8-1.2.2-.4.4-1 .4-2 .1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1-.2-1.6-.4-2-.2-.5-.4-.9-.8-1.2-.3-.4-.7-.6-1.2-.8-.4-.2-1-.4-2-.4-1.2-.1-1.6-.1-4.7-.1z"/><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.3-8.3a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0z"/></svg>
         @del_sud_italiano_
@@ -814,7 +815,7 @@ const galerie = (Array.isArray(cms.galerie) && cms.galerie.length > 0) ? cms.gal
         <p class="eyebrow">Unser Olivenöl</p>
         <h2 class="sec-title">Natives Olivenöl aus <em>Süditalien</em></h2>
         <div class="gold-line"></div>
-        <p>Ein Stück unserer Heimat zum Mitnehmen: Unser Olivenöl stammt aus dem eigenen Familienbetrieb in Süditalien. Von der Ernte bis zur Abfüllung liegt alles in den Händen unserer Familie — ehrlich, traditionell und in bester Qualität.</p>
+        <p>Ein Stück unserer Heimat zum Mitnehmen: Unser Olivenöl stammt aus dem eigenen Familienbetrieb in Süditalien. Von der Ernte bis zur Abfüllung liegt alles in den Händen unserer Familie: ehrlich, traditionell und in bester Qualität.</p>
         <p>Der volle, aromatische Geschmack macht es zum Herzstück unserer Küche. Probieren Sie es bei uns im Restaurant.</p>
         <span class="feature-note">
           <svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
@@ -881,7 +882,7 @@ const galerie = (Array.isArray(cms.galerie) && cms.galerie.length > 0) ? cms.gal
         </div>
       </div>
     </div>
-    <p class="reviews-disclaimer">Auszüge echter Gästebewertungen, unverändert übernommen aus unserem Google-Unternehmensprofil. Eine eigene Überprüfung, ob einzelne Bewertungen von Gästen mit tatsächlichem Besuch stammen, nehmen wir nicht vor. Aus Datenschutzgründen werden die Bewertungen statisch auf unserer Seite angezeigt — es findet keine Verbindung zu externen Bewertungsplattformen statt.</p>
+    <p class="reviews-disclaimer">Auszüge echter Gästebewertungen, unverändert übernommen aus unserem Google-Unternehmensprofil. Eine eigene Überprüfung, ob einzelne Bewertungen von Gästen mit tatsächlichem Besuch stammen, nehmen wir nicht vor. Aus Datenschutzgründen werden die Bewertungen statisch auf unserer Seite angezeigt, es findet keine Verbindung zu externen Bewertungsplattformen statt.</p>
   </div>
 </section>
 
@@ -907,7 +908,7 @@ const galerie = (Array.isArray(cms.galerie) && cms.galerie.length > 0) ? cms.gal
         </div>
       </div>
       <div class="reveal-r contact-cta">
-        <p class="c-value" style="margin-bottom:22px;font-size:0.95rem;line-height:1.75;color:rgba(255,255,255,0.82);text-align:center;">Reservierungen, Fragen oder Anregungen —<br/>rufen Sie uns einfach an, wir freuen uns auf Sie.</p>
+        <p class="c-value" style="margin-bottom:22px;font-size:0.95rem;line-height:1.75;color:rgba(255,255,255,0.82);text-align:center;">Reservierungen, Fragen oder Anregungen?<br/>Rufen Sie uns einfach an, wir freuen uns auf Sie.</p>
         <a class="btn btn-gold" href={`tel:${cms.phone_link}`} style="width:100%;max-width:340px;justify-content:center;gap:10px;text-decoration:none;box-sizing:border-box;display:flex;align-items:center;">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.9 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.81 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
           Jetzt anrufen &amp; reservieren
@@ -916,7 +917,6 @@ const galerie = (Array.isArray(cms.galerie) && cms.galerie.length > 0) ? cms.gal
         <div class="map-ph" style="width:100%;max-width:340px;box-sizing:border-box;margin-top:28px;">
           <svg viewBox="0 0 24 24"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
           <span>{cms.address_street} · {cms.address_zip} {cms.address_city}</span>
-          <span style="font-size:0.72rem;opacity:0.45">[ Google Maps nach DSGVO-Einwilligung einbinden ]</span>
           <a href={`https://maps.google.com/?q=${encodeURIComponent(cms.address_street + ' ' + cms.address_zip + ' ' + cms.address_city)}`} target="_blank" rel="noopener noreferrer">In Google Maps öffnen &rarr;</a>
         </div>
       </div>
@@ -933,7 +933,7 @@ const galerie = (Array.isArray(cms.galerie) && cms.galerie.length > 0) ? cms.gal
     <div class="faq-list">
       <details class="faq-item reveal">
         <summary class="faq-q">Wo ist das Restaurant Del Sud in Frankenberg?</summary>
-        <p class="faq-a">Del Sud befindet sich in der Ritterstraße 3, 35066 Frankenberg (Eder), mitten in der Innenstadt — gut erreichbar und mit Parkmöglichkeiten in der Nähe.</p>
+        <p class="faq-a">Del Sud befindet sich in der Ritterstraße 3, 35066 Frankenberg (Eder), mitten in der Innenstadt, gut erreichbar und mit Parkmöglichkeiten in der Nähe.</p>
       </details>
       <details class="faq-item reveal">
         <summary class="faq-q">Wann hat Del Sud geöffnet?</summary>
@@ -949,15 +949,15 @@ const galerie = (Array.isArray(cms.galerie) && cms.galerie.length > 0) ? cms.gal
       </details>
       <details class="faq-item reveal">
         <summary class="faq-q">Gibt es vegetarische Gerichte?</summary>
-        <p class="faq-a">Ja, unsere Speisekarte bietet zahlreiche vegetarische Optionen — von Pizza Margherita über Pasta mit Gemüse bis zu frischen Salaten.</p>
+        <p class="faq-a">Ja, unsere Speisekarte bietet zahlreiche vegetarische Optionen, von Pizza Margherita über Pasta mit Gemüse bis zu frischen Salaten.</p>
       </details>
       <details class="faq-item reveal">
         <summary class="faq-q">Gibt es auch Familienpizzen?</summary>
-        <p class="faq-a">Ja, auf Anfrage backen wir gerne Familienpizzen im XXL-Format zum Teilen. Sprechen Sie uns einfach an — wir freuen uns darauf.</p>
+        <p class="faq-a">Ja, auf Anfrage backen wir gerne Familienpizzen im XXL-Format zum Teilen. Sprechen Sie uns einfach an, wir freuen uns darauf.</p>
       </details>
       <details class="faq-item reveal">
         <summary class="faq-q">Kann man bei Del Sud Feiern und Events veranstalten?</summary>
-        <p class="faq-a">Ja, ob Geburtstag, Konfirmation, Taufe, Familienfeier oder Firmenessen — auch für Vorträge, Lesungen und kleine Kulturabende bieten wir den passenden Rahmen. Unsere Räumlichkeiten lassen sich für geschlossene Gesellschaften anmieten, Menü und Ablauf stimmen wir individuell mit Ihnen ab.</p>
+        <p class="faq-a">Ja, ob Geburtstag, Konfirmation, Taufe, Familienfeier oder Firmenessen: Auch für Vorträge, Lesungen und kleine Kulturabende bieten wir den passenden Rahmen. Unsere Räumlichkeiten lassen sich für geschlossene Gesellschaften anmieten, Menü und Ablauf stimmen wir individuell mit Ihnen ab.</p>
       </details>
     </div>
   </div>
@@ -994,15 +994,30 @@ const galerie = (Array.isArray(cms.galerie) && cms.galerie.length > 0) ? cms.gal
 <script>
   // getDay(): 0=So … 6=Sa — So mittags+abends, Mo/Di nur abends, Mi Ruhetag, Do–Sa mittags+abends
   const H={0:[{s:'11:30',e:'14:30'},{s:'17:30',e:'22:00'}],1:[{s:'17:30',e:'22:00'}],2:[{s:'17:30',e:'22:00'}],3:[],4:[{s:'11:30',e:'14:30'},{s:'17:30',e:'22:00'}],5:[{s:'11:30',e:'14:30'},{s:'17:30',e:'22:00'}],6:[{s:'11:30',e:'14:30'},{s:'17:30',e:'22:00'}]};
-  const now=new Date(),day=now.getDay(),hm=now.getHours()*60+now.getMinutes(),slots=H[day]||[];
-  const open=slots.some(sl=>{const[sh,sm]=sl.s.split(':').map(Number),[eh,em]=sl.e.split(':').map(Number);return hm>=sh*60+sm&&hm<=eh*60+em;});
+  // Immer deutsche Zeit, egal welche Zeitzone das Gerät des Besuchers hat
+  const berlinNow=()=>{const d=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Berlin'}));return{day:d.getDay(),hm:d.getHours()*60+d.getMinutes()};};
+  const toMin=(t)=>{const[h,m]=t.split(':').map(Number);return h*60+m;};
+  const dauer=(min)=>{const h=Math.floor(min/60),m=min%60;return[h?h+' Std.':'',m?m+' Min.':''].filter(Boolean).join(' ');};
+  const TAGE=['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag'];
+  const getStatus=(day,hm)=>{
+    const slots=H[day];
+    if(slots.some(sl=>hm>=toMin(sl.s)&&hm<toMin(sl.e)))return{open:true,text:'Jetzt geöffnet'};
+    const heute=slots.find(sl=>toMin(sl.s)>hm);
+    if(heute)return{open:false,text:'Jetzt geschlossen, wir öffnen in '+dauer(toMin(heute.s)-hm)};
+    let n=1;while(!H[(day+n)%7].length)n++;
+    const wann=n===1?'morgen':'am '+TAGE[(day+n)%7];
+    return{open:false,text:(slots.length?'Jetzt geschlossen':'Heute Ruhetag')+', wir öffnen '+wann+' um '+H[(day+n)%7][0].s+' Uhr'};
+  };
   const dot=document.getElementById('dot'),st=document.getElementById('stext');
   const hDot=document.getElementById('hero-dot'),hSt=document.getElementById('hero-stext');
-  let statusText='';
-  if(!slots.length){dot.className='dot closed';hDot.className='hero-dot closed';statusText='Heute Ruhetag (Mittwoch)';}
-  else if(open){statusText='Jetzt geöffnet';}
-  else{dot.className='dot closed';hDot.className='hero-dot closed';const nx=slots.find(sl=>{const[sh,sm]=sl.s.split(':').map(Number);return sh*60+sm>hm;});statusText=nx?'Öffnet heute um '+nx.s+' Uhr':'Heute geschlossen';}
-  st.textContent=statusText;hSt.textContent=statusText;
+  const updateStatus=()=>{
+    const{day,hm}=berlinNow(),s=getStatus(day,hm);
+    dot.classList.toggle('closed',!s.open);hDot.classList.toggle('closed',!s.open);
+    st.textContent=s.text;hSt.textContent=s.text;
+  };
+  updateStatus();
+  setInterval(updateStatus,30000);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)updateStatus();});
 
   const nav=document.getElementById('nav');
   window.addEventListener('scroll',()=>{nav.classList.toggle('scrolled',scrollY>60);document.getElementById('btt').classList.toggle('show',scrollY>400);},{passive:true});
