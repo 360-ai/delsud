@@ -172,8 +172,12 @@ const galerie = (Array.isArray(cms.galerie) && cms.galerie.length > 0) ? cms.gal
     .nav-inner{display:flex;align-items:center;justify-content:space-between;height:100%;}
     .nav-logo{display:flex;align-items:center;gap:10px;}
     nav.scrolled .nav-logo-text{opacity:1;}
-    nav:not(.scrolled) .nav-logo img{transform:translateY(12px) scale(1.75);transform-origin:0 50%;}
     .nav-logo img{transition:transform var(--ease);width:36px;height:36px;border-radius:50%;object-fit:cover;border:1.5px solid var(--gold);}
+    /* Startbereich: Logo groß, beim Scrollen und bei offenem Menü klein */
+    .nav-logo img{transform-origin:0 50%;}
+    nav:not(.scrolled):not(:has(.hamburger.open)) .nav-logo img{transform:translateY(40px) scale(3.2);border-width:1px;}
+    @media(max-width:800px){nav:not(.scrolled):not(:has(.hamburger.open)) .nav-logo img{transform:translateY(27px) scale(2.6);}}
+    @media(min-width:801px){.hero .hero-content{padding-top:calc(var(--nav-h) + 92px);}}
     .nav-logo-text{font-family:var(--font-serif);font-size:1.25rem;font-weight:700;color:#fff;letter-spacing:0.08em;opacity:0;transition:opacity var(--ease);}
     .nav-links{display:flex;align-items:center;gap:21px;}
     .nav-links a{font-size:0.78rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.82);transition:color var(--ease);}
