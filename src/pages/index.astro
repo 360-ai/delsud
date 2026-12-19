@@ -49,6 +49,7 @@ const fallbackGalerie = [
   { bild: { filename: '/images/galerie-27.webp' }, beschriftung: 'Tagliatelle al Pesto' },
   { bild: { filename: '/images/galerie-29.webp' }, beschriftung: 'Frische Pasta, jeden Tag' },
   { bild: { filename: '/images/galerie-30.webp' }, beschriftung: 'Herzhafte Bruschetta' },
+  { bild: { filename: '/images/galerie-15.webp' }, beschriftung: 'Pizza mit Salsiccia & Friarielli' },
 ];
 
 try {
@@ -432,6 +433,7 @@ const galerie = (Array.isArray(cms.galerie) && cms.galerie.length > 0) ? cms.gal
       .offer-card{grid-template-columns:108px 1fr;gap:18px;align-items:start;}
       .offer-card .offer-img{aspect-ratio:1;}
       .offer-card:first-child .offer-body{padding:24px 22px;}
+      .offer-card:first-child::after{background:linear-gradient(to bottom,transparent,rgba(38,9,9,0.82) 38%,rgba(38,9,9,0.96) 70%);}
     }
     /* Schnellleiste am Handy */
     .schnell{display:none;}
@@ -677,7 +679,7 @@ const galerie = (Array.isArray(cms.galerie) && cms.galerie.length > 0) ? cms.gal
     <div class="gold-line reveal"></div>
     <div class="offer-cards">
       <div class="offer-card reveal">
-        <img class="offer-img" src="/images/offer-pizza-salsiccia.webp" alt="Pizza mit Salsiccia und Friarielli im Del Sud" width="1200" height="1330" loading="lazy" decoding="async" />
+        <img class="offer-img" src="/images/offer-pizza-mortadella.webp" alt="Pizza mit Burrata, Mortadella und Pistazien im Del Sud" width="969" height="1132" loading="lazy" decoding="async" />
         <div class="offer-body">
         <h3>Pizzeria</h3>
         <p>Handgezogener Teig, 48 Stunden gereift, mit besten Zutaten belegt: neapolitanische Tradition auf dem Teller.</p>
