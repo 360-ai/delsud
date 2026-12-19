@@ -465,7 +465,8 @@ const galerie = (Array.isArray(cms.galerie) && cms.galerie.length > 0) ? cms.gal
       .scroll-cue{display:none;}
     }
     /* Betriebsferien */
-    .ferien-hero{max-width:46ch;margin-top:14px;font-size:0.92rem;line-height:1.55;color:rgba(255,255,255,0.88);}
+    .ferien-hero{max-width:62ch;text-wrap:balance;margin-top:14px;font-size:0.92rem;line-height:1.55;color:rgba(255,255,255,0.88);}
+    .hero:has(.ferien-hero:not([hidden])) .scroll-cue{display:none;}
     .ferien-hero strong{color:var(--gold-lt);}
     .ferien-box{background:#fff;border:1px solid var(--gold);border-radius:12px;padding:18px 20px;margin-bottom:24px;font-size:0.97rem;line-height:1.6;color:var(--text);}
     .ferien-box strong{display:block;font-family:var(--font-serif);font-size:1.35rem;line-height:1.2;color:var(--burg);margin-bottom:4px;}
