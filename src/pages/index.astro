@@ -1037,6 +1037,13 @@ const galerie = (Array.isArray(cms.galerie) && cms.galerie.length > 0) ? cms.gal
   setInterval(updateStatus,30000);
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)updateStatus();});
 
+  // Klicks auf Telefonlinks zählen. Bewusst nicht per data-umami-event: das hält den Anruf an, bis der Statistik-Server antwortet.
+  document.addEventListener('click',(e)=>{
+    const a=e.target.closest('a[href^="tel:"]');if(!a)return;
+    const stelle=a.closest('.schnell')?'Leiste unten':({home:'Startbereich',events:'Feiern',hours:'Öffnungszeiten',contact:'Kontakt',faq:'Fragen'})[a.closest('section')?.id]||'Sonstige';
+    try{window.umami?.track('Anruf-Klick',{stelle});}catch(err){}
+  });
+
   const nav=document.getElementById('nav');
   window.addEventListener('scroll',()=>{nav.classList.toggle('scrolled',scrollY>60);document.getElementById('btt').classList.toggle('show',scrollY>400);document.getElementById('schnell').classList.toggle('show',scrollY>innerHeight*0.7);},{passive:true});
 
