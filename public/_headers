@@ -4,3 +4,7 @@
   Content-Disposition: inline
 /downloads/*
   Content-Disposition: inline
+
+# Technische Pages-Adresse nicht bei Google listen (Doppelung zu delsud-frankenberg.de)
+https://delsud1.pages.dev/*
+  X-Robots-Tag: noindex
